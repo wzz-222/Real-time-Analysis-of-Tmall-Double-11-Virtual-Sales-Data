@@ -10,8 +10,8 @@ raw_order(Kafka) → Flink 清洗/拆单/打标 → order_result(Kafka)
 ## 目录结构
 ```
 src/main/java/com/realtime/ 
- ├── Double11StreamJob.java   # Flink 作业入口，含清洗逻辑
- └── entity/
+├── Double11StreamJob.java   # Flink 作业入口，含清洗逻辑
+└── entity/
     ├── OrderMain.java       # 订单主表（输入）
     ├── OrderDetail.java     # 订单明细（输入）
     └── OrderResultDTO.java  # 清洗结果（输出）
