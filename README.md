@@ -1,5 +1,3 @@
-# TmaoDouble11
-Real-time Analysis of Tmall Double 11 Virtual Sales Data
 # 双十一订单实时统计与可视化系统
 
 本项目基于 **Flink + Kafka + Redis + Spring Boot**，实现订单数据清洗、实时统计、结果存储和大屏接口查询。
