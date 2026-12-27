@@ -8,14 +8,14 @@
 raw_order(Kafka) → Flink 清洗/拆单/打标 → order_result(Kafka)
 
 ## 目录结构
-
+```
 src/main/java/com/realtime/ 
  ├── Double11StreamJob.java   # Flink 作业入口，含清洗逻辑
  └── entity/
     ├── OrderMain.java       # 订单主表（输入）
     ├── OrderDetail.java     # 订单明细（输入）
     └── OrderResultDTO.java  # 清洗结果（输出）
-
+```
 ## 输入输出
 
 - 输入主题：raw_order
@@ -28,7 +28,7 @@ src/main/java/com/realtime/
 3. 提交 Flink 作业或本地运行 main 方法
 
 ## 输入 JSON 示例
-
+```
 {
   "orderNo": "A001",
   "totalPrice": 2599,
@@ -42,9 +42,9 @@ src/main/java/com/realtime/
     }
   ]
 }
-
+```
 ## 输出 JSON 示例
-
+```
 {
   "orderNo": "A001",
   "totalPrice": 2599,
@@ -56,4 +56,4 @@ src/main/java/com/realtime/
   "orderSize": "中额订单",
   "brand": "华为"
 }
-
+```
