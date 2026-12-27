@@ -16,9 +16,7 @@ src/main/java/com/realtime/
 └── entity/
 
     ├── OrderMain.java       # 订单主表（输入）
-    
     ├── OrderDetail.java     # 订单明细（输入）
-    
     └── OrderResultDTO.java  # 清洗结果（输出）
 
 ## 输入输出
