@@ -5,7 +5,7 @@
 ## 项目流程
 
 ```text
-模拟数据生成 Jar
+运行Jar包生成模拟数据
 → Kafka 原始订单
 → Flink 清洗与拆单
 → Kafka 清洗结果
